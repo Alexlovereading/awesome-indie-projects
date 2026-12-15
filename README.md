@@ -32,6 +32,7 @@ This repository showcases a variety of indie projects across different categorie
 | — | [Free Trial AI Tools](https://www.freetrialaitools.top/) | Directory for comparing AI products with a free plan or time-limited trial. | Web | N/A | N/A | N/A | N/A | N/A |
 | — | [MeetNewAI](https://meetnewai.com/) | Free bilingual directory of AI tools, AI games, and MCP servers | Web | N/A | N/A | N/A | N/A | N/A |
 | N/A | [ArtiGram](https://artigram.cafeboon.com) | Free gallery of interactive HTML artifacts made by people and AI assistants, with a remote MCP server | Web | N/A | N/A | N/A | N/A | N/A |
+| N/A | [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Open 15-language CC BY 4.0 health directory, 41 free browser-private clinical calculators, 5 SKILL.md agent skills, and zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) | Web, MCP, CLI | Cloudflare Workers, OpenAPI 3.1, MCP | Free ($0) | N/A | 14-12-2026 | 15-12-2026 |
 
 [⬆️ Go to Top](#-categories)
 
